@@ -22,16 +22,17 @@ The knowledge is valuable because fans need one place to answer questions about 
 
 | # | Source | Description | URL or location |
 |---|--------|-------------|-----------------|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-| 9 | | | |
-| 10 | | | |
+| 1 | MetLife Stadium Public Transportation | Official stadium guide to transit options for reaching MetLife | https://www.metlifestadium.com/plan-your-visit/public-transportation/ |
+| 2 | NJ TRANSIT Meadowlands Service | NJ TRANSIT main page for Meadowlands rail service | https://www.njtransit.com/meadowlands |
+| 3 | MetLife Stadium Guest Policies | Official rules on tickets, wristbands, bag policy, and entry requirements | https://www.metlifestadium.com/plan-your-visit/guest-policies/ |
+| 4 | MetLife Stadium A–Z Guide | Alphabetical reference for stadium amenities and event rules | https://www.metlifestadium.com/plan-your-visit/a-z-guide/ |
+| 5 | MetLife Stadium Parking Information | Parking lot hours, pricing, and tailgating rules for general events | https://www.metlifestadium.com/plan-your-visit/parking-tailgating/general-event-parking/ |
+| 6 | NJ TRANSIT FIFA World Cup 2026 Information | NJ TRANSIT's dedicated World Cup 2026 service and ticketing page | https://www.njtransit.com/fifa2026 |
+| 7 | NYC DOT World Cup Transportation Guide | NYC Department of Transportation guide to street closures, transit, and getting around during World Cup 2026 | https://www.nyc.gov/html/dot/html/about/worldcup.shtml |
+| 8 | NYC $26 Dining Program Announcement | Mayor's office announcement of the Five Borough $26 World Cup dining program | https://www.nyc.gov/mayors-office/news/2026/05/mayor-mamdani--nyc-tourism--nynj-host-committee-announce-program |
+| 9 | Eater New York World Cup Dining Guide | Editorial guide to restaurants and watch spots for World Cup 2026 in NYC/NJ | https://ny.eater.com/dining-out-in-ny/411934/world-cup-2026-nyc-new-jersey-where-to-watch-best-restaurants-guide |
+| 10 | NJ Transit World Cup Train Tickets | Official NJ Transit ticketing page for World Cup train service to MetLife Stadium | https://njtworldcup.com/ticket/ |
+| 11 | Reddit NYC Community | Community tips, fan reports, and local knowledge from r/nyc | https://www.reddit.com/r/nyc/ |
 
 ---
 
